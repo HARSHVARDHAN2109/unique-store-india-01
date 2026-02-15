@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Your Cart - Unique Store India</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="main-header">
+    <div class="logo">UNIQUE STORE INDIA</div>
+    <nav>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<div class="cart-container">
+
+    <div class="cart-left">
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+    </div>
+
+    <div class="cart-right">
+        <h2>Order Summary</h2>
+        <p id="cartTotal"></p>
+
+        <h3>Delivery Details</h3>
+
+        <input type="text" id="customerName" placeholder="Full Name">
+        <input type="text" id="customerPhone" placeholder="Phone Number">
+        <textarea id="customerAddress" placeholder="Full Address"></textarea>
+
+        <button class="place-order-btn" onclick="placeOrder()">
+            Place Order via WhatsApp
+        </button>
+
+        <button class="payment-btn" onclick="window.location.href='payment.html'">
+            Go to Payment Page
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+displayCartPage();
+loadSavedAddress();
+</script>
+
+</body>
+</html>
